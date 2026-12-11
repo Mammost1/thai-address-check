@@ -39,7 +39,7 @@
     "thailand"
   ],
   "dependencies": {
-    "@geothai/core": "5.0.0",
+    "@geothai/core": "5.0.1",
     "csv-parse": "7.0.3",
     "read-excel-file": "9.3.14"
   },
